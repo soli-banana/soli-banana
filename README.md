@@ -5,13 +5,13 @@
 
 <img src="assets/banner.png" width="100%" alt="my digital world">
 
-# ✧ welcome to my little corner of the internet ✧
+# ✧ welcome to my little corner ! ✧
 
 `✦ PERSONAL ARCHIVE ✦ DIGITAL DIARY ✦ EST. 2026 ✦`
 
 <img src="assets/gifs/welcome.gif" width="180" alt="welcome gif">
 
-*just a human collecting memories, music and pixels.*
+*hi!!! its me the laziest chud.*
 
 [ HOME ](#home) • [ ABOUT ME ](#about-me) • [ ART ](#my-art) • [ FAVORITES ](#favorites) • [ MUSIC ](#music)
 
@@ -23,8 +23,6 @@
 
 ## 🖥️ HOME.exe
 
-> Welcome to my little digital universe.
->
 > A place for things I love, things I create,
 > fictional worlds I get attached to,
 > and little pieces of my personality.
@@ -43,7 +41,7 @@
 
 <a name="about-me"></a>
 
-Hi! I'm **[YOUR NAME / NICKNAME]**.
+Yooo I'm **Soli!**!.
 
 I'm a friendly, emotional, creative and sometimes chaotic person who loves making jokes, discovering new things and getting attached to fictional characters.
 
