@@ -12,25 +12,13 @@
 
 `✦ hi!!! its me the laziest chud ✦`
 
-[ HOME ](#home) • [ ABOUT ME ](#about-me) • [ ART ](#my-art) • [ FAVORITES ](#favorites) • [ MUSIC ](#music)
+---
 
-</div>
+[ ABOUT ME ](#about-me) • [ ART ](#my-art) • [ FAVORITES ](#favorites) • [ MUSIC ](#music)
 
 ---
 
-<a name="home"></a>
-
-## 🖥️ HOME.exe
-
-> A place for things I love, things I create,
-> fictional worlds I get attached to,
-> and little pieces of my personality.
->
-> Feel free to look around. ♡
-
 <div align="center">
-
-`[ status: online ]` ` [ currently: listening to music ]`
 
 <img src="assets/gifs/divider.gif" width="80%" alt="decorative divider">
 
