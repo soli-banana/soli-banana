@@ -3,12 +3,8 @@
 
 <div align="center">
 
-<img src="assets/banner.png" width="100%" alt="my digital world">
+<img src="assets/banner1.png" width="100%" alt="my digital world">
 <div align="center">
-
-<h1>✧ Soli.exe ✧</h1>
-
-</div>
 
 # ✧ welcome to my little corner ! ✧
 
