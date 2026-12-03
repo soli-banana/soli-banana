@@ -27,12 +27,12 @@
   <tr>
     <td width="65%" valign="middle">
 
-      let’s get to know each other yay
+      lets get to know each other yay
 
-      yooo I'm Soli!
+      yooo im Soli!
 
-      i really enjoy meeting people, so please don’t be shy
-      but don’t forget to respect personal boundaries!
+      i really enjoy meeting people, so please dont be shy
+      but dont forget to respect personal boundaries!
 
       feel free to explore
 
