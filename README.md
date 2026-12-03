@@ -12,8 +12,6 @@
 
 `✦ hi!!! its me the laziest chud ✦`
 
-<img src="assets/gifs/welcome.gif" width="180" alt="welcome gif">
-
 [ HOME ](#home) • [ ABOUT ME ](#about-me) • [ ART ](#my-art) • [ FAVORITES ](#favorites) • [ MUSIC ](#music)
 
 </div>
@@ -42,9 +40,25 @@
 
 <a name="about-me"></a>
 
-Yooo I'm **Soli!**!
+<table>
+  <tr>
+    <td width="65%" valign="middle">
 
-I'm a friendly, emotional, creative and sometimes chaotic person who loves making stupid jokes and discovering new things 
+      let’s get to know each other yay
+
+      yooo I'm Soli!
+
+      i really enjoy meeting people, so please don’t be shy
+      but don’t forget to respect personal boundaries!
+
+      feel free to explore
+
+  </td>
+    <td width="35%" align="center">
+      <img src="assets/gifs/come-here-poco.gif" width="180">
+    </td>
+  </tr>
+</table>
 
 A few things about me:
 
