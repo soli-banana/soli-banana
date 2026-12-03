@@ -53,7 +53,7 @@ A few things about me:
 - ♡ personal space and boundaries matter to me
 
 <details>
-<summary>✧ random facts</summary>
+<summary>✧ random facts ✧</summary>
 
 - music is one of my fav ways to express myself
 - i loooveee making gifts for my friends
@@ -63,7 +63,7 @@ A few things about me:
 </details>
 
 <details>
-<summary>✧ DNI</summary>
+<summary>DNI</summary>
   
 [basic DNI list](https://basic-dni.crd.co/)
   
