@@ -16,10 +16,10 @@
 ---
 
 <div align="center">
-
-<img src="assets/gifs/divider.gif" width="80%" alt="decorative divider">
-
+  
 ## ✦ ABOUT ME
+  
+<img src="assets/gifs/fruit-oranges.gif" width="600">
 
 <a name="about-me"></a>
 
