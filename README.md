@@ -6,7 +6,7 @@
 <img src="assets/banner1.png" width="100%" alt="my digital world">
 <div align="center">
 
-<img src="assets/gifs/hangingstars.gif" width="100">
+<img src="assets/gifs/hangingstars.gif" width="500">
 
 # ✧ welcome to my little corner ! ✧
 
