@@ -9,11 +9,9 @@
 
 `✦ hi!!! its me the laziest chud ✦`
 
----
 
 [ ABOUT ME ](#about-me) • [ ART ](#my-art) • [ FAVORITES ](#favorites) • [ MUSIC ](#music)
 
----
 
 <div align="center">
   
@@ -45,26 +43,31 @@
 
 A few things about me:
 
-- ♡ I love drawing and creating things.
-- ♡ I'm a big music enthusiast.
-- ♡ I enjoy books, games and animated shows.
-- ♡ I love making people laugh.
-- ♡ I care deeply about the people close to me.
-- ♡ I'm always happy to help when someone needs me.
-- ♡ Personal space and boundaries matter to me.
+- ♡ i love drawing and creating things, you can see my art here or on my discord server
+- ♡ im a big music enthusiast, check my playlist
+- ♡ i enjoy books, games and animated shows/cartoons
+- ♡ i love making people laugh reeeally much
+- ♡ i care deeply about the people close to me, they're my world
+- 
+- ♡ im always here to help, just ask me
+- ♡ personal space and boundaries matter to me
 
 <details>
-<summary>✧ a few random facts about me</summary>
+<summary>✧ random facts</summary>
 
-- I can get emotionally invested in fictional characters.
-- Music is one of my favorite ways to express myself.
-- I love collecting little things that inspire me.
-- I can be very talkative when I'm comfortable.
-- I appreciate kindness, humor and genuine people.
+- music is one of my fav ways to express myself
+- i loooveee making gifts for my friends
+- i dont talk much myself but thats cuz i like to listen
+- i appreciate kindness, humor and genuine people. be nice!
 
 </details>
 
----
+<details>
+<summary>✧ DNI</summary>
+  
+[basic DNI list](https://basic-dni.crd.co/)
+  
+</details>
 
 ## 🎨 MY ART GALLERY
 
