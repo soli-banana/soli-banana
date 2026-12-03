@@ -6,6 +6,8 @@
 <img src="assets/banner1.png" width="100%" alt="my digital world">
 <div align="center">
 
+<img src="assets/gifs/hangingstars.gif" width="100">
+
 # ✧ welcome to my little corner ! ✧
 
 `✦ PERSONAL ARCHIVE ✦ DIGITAL DIARY ✦ EST. 2026 ✦`
