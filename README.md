@@ -47,10 +47,14 @@ A few things about me:
 - ♡ im a big music enthusiast, check my playlist
 - ♡ i enjoy books, games and animated shows/cartoons
 - ♡ i love making people laugh reeeally much
-- ♡ i care deeply about the people close to me, they're my world
-- 
 - ♡ im always here to help, just ask me
 - ♡ personal space and boundaries matter to me
+
+
+♡ i care deeply about the people close to me, they're my world hihiih guys
+  <img src="assets/gifs/alien-cat.gif" width="50">
+
+
 
 <details>
 <summary>✧ random facts ✧</summary>
