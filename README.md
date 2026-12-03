@@ -10,11 +10,9 @@
 
 # ✧ welcome to my little corner ! ✧
 
-`✦ PERSONAL ARCHIVE ✦ DIGITAL DIARY ✦ EST. 2026 ✦`
+`✦ hi!!! its me the laziest chud ✦`
 
 <img src="assets/gifs/welcome.gif" width="180" alt="welcome gif">
-
-*hi!!! its me the laziest chud*
 
 [ HOME ](#home) • [ ABOUT ME ](#about-me) • [ ART ](#my-art) • [ FAVORITES ](#favorites) • [ MUSIC ](#music)
 
