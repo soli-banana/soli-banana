@@ -40,8 +40,6 @@
 
 ## ✦ ABOUT ME
 
-<div class="tenor-gif-embed" data-postid="22993053" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/come-here-poco-brawl-stars-take-my-hand-hold-my-hand-gif-22993053">Come Here Poco Sticker</a>from <a href="https://tenor.com/search/come+here-stickers">Come Here Stickers</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
-
 <a name="about-me"></a>
 
 Yooo I'm **Soli!**!
