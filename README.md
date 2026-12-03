@@ -8,7 +8,7 @@
 
 <img src="assets/gifs/hangingstars.gif" width="600">
 
-# ✧ welcome to my little corner ! ✧
+<img src="assets/gifs/welcometo.gif" width="600">
 
 `✦ hi!!! its me the laziest chud ✦`
 
