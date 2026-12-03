@@ -1,6 +1,3 @@
-
-<!-- ✧ PERSONAL INTERNET SPACE ✧ -->
-
 <div align="center">
 
 <img src="assets/banner1.png" width="100%" alt="my digital world">
@@ -21,8 +18,6 @@
 <div align="center">
 
 <img src="assets/gifs/divider.gif" width="80%" alt="decorative divider">
-
-</div>
 
 ## ✦ ABOUT ME
 
