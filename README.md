@@ -11,7 +11,7 @@
 
 <img src="assets/gifs/welcome.gif" width="180" alt="welcome gif">
 
-*hi!!! its me the laziest chud.*
+*hi!!! its me the laziest chud*
 
 [ HOME ](#home) • [ ABOUT ME ](#about-me) • [ ART ](#my-art) • [ FAVORITES ](#favorites) • [ MUSIC ](#music)
 
@@ -41,11 +41,9 @@
 
 <a name="about-me"></a>
 
-Yooo I'm **Soli!**!.
+Yooo I'm **Soli!**!
 
-I'm a friendly, emotional, creative and sometimes chaotic person who loves making jokes, discovering new things and getting attached to fictional characters.
-
-I enjoy meaningful connections, music, art, games and spending time in worlds that make me feel something.
+I'm a friendly, emotional, creative and sometimes chaotic person who loves making stupid jokes and discovering new things 
 
 A few things about me:
 
