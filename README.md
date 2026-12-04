@@ -78,6 +78,8 @@ A FEW THINGS ABOUT ME:
   
 </details>
 
+---
+
 ## 🎨 MY ART GALLERY
 <img src="assets/gifs/heart-orange.gif" width="850">
 
@@ -119,7 +121,7 @@ i have just a small amount of them
 
 - Alan Becker animations
 - Brawl Stars
-- Sky cotl
+- Sky Cotl
 - The Henry Stickmin Collection (THSC)
 - Demon Slayer (KNY)
 - Jujutsu Kaisen (JJK)
@@ -186,15 +188,25 @@ music is a huge part of me check this out
 ---
 
 ## 🎮 GAMES & BOOKS
+<img src="assets/gifs/book.gif" width="350">
 
 <details>
-<summary>🎮 games I enjoy</summary>
+<summary>🎮 games</summary>
+i really love roguelike ones
 
-My gaming corner.
+- Dead Cells
+- The Binding of Isaac: Rebirth
+- Mewgenics
+- Balatro
 
-*More favorites coming soon...*
+but there're others!
+- Sky Cotl (i play it a lot)
+- Brawl Stars
+- Super Animal Royale
 
 </details>
+
+
 
 <details>
 <summary>📚 books & stories</summary>
