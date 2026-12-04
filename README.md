@@ -17,7 +17,7 @@
   
 ## ✦ ABOUT ME
   
-<img src="assets/gifs/fruit-oranges.gif" width="600">
+<img src="assets/gifs/fruit-oranges.gif" width="450">
 
 <a name="about-me"></a>
 
