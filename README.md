@@ -141,7 +141,7 @@ i have just a small amount of them
 <summary>MARVEL UNIVERSE</summary>
 
 the entire Marvel universe but im a bit larper. Spiderman on top
-<img src="assets/gifs/gumball.gif" width="180" alt="favorite animation">
+<img src="assets/gifs/spider-man.gif" width="180">
 
 </details>
 
