@@ -10,7 +10,7 @@
 `✦ hi!!! its me the laziest chud ✦`
 
 
-[ ABOUT ME ](#about-me) • [ ART ](#my-art) • [ FAVORITES ](#favorites) • [ MUSIC ](#music)
+[ ABOUT ME ](#about-me) • [ ART ](#my-art) • [ FANDOMS ](#fandoms) • [ MUSIC ](#music)
 
 
 <div align="center">
@@ -105,9 +105,10 @@ More sketches, experiments and finished pieces will appear here.
 
 ---
 
-## 🎬 MY FAV FANDOMS
+## 🎬 MY FANDOMS
+<img src="assets/gifs/cats.gif" width="400">
 
-<a name="favorites"></a>
+<a name="fandoms"></a>
 
 i have just a small amount of them
 
