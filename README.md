@@ -156,15 +156,16 @@ the entire Marvel universe but im a bit larper. Spiderman on top
 
 ---
 
-## 🎧 MUSIC PLAYER
+## 🎧 MUSIC
 
 <a name="music"></a>
 
-Music is a huge part of my little universe.
+music is a huge part of me check this out
 
-**Main genres:** Alternative Rock / Rock
+**main genres:** alternative rock / rock
 
-**Artists & bands I love:**
+<details>
+<summary>artists & bands i love</summary>
 
 - Radiohead
 - Nirvana
@@ -175,6 +176,8 @@ Music is a huge part of my little universe.
 - Arctic Monkeys
 - The Neighbourhood
 - Bob Moses
+
+</details>
 
 <details>
 <summary>♫ my music taste</summary>
