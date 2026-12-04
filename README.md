@@ -96,10 +96,12 @@ im an artist!
 </div>
 
 <details>
-<summary>✧ about my art</summary>
+<summary>✧ my discord server</summary>
 
-This section is always growing.
-More sketches, experiments and finished pieces will appear here.
+i didnt make one yet lol-
+
+<img src="assets/decorations/aesthetic3.png" width="110">
+
 
 </details>
 
