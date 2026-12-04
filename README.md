@@ -41,7 +41,7 @@
   </tr>
 </table>
 
-A few things about me:
+A FEW THINGS ABOUT ME:
 
 - ♡ i love drawing and creating things, you can see my art here or on my discord server
 - ♡ im a big music enthusiast, check my playlist
@@ -77,12 +77,11 @@ A few things about me:
 </details>
 
 ## 🎨 MY ART GALLERY
+<img src="assets/gifs/heart-orange.gif" width="950">
 
 <a name="my-art"></a>
 
-This is my little creative archive.
-
-A collection of drawings, experiments, sketches and things I make.
+im an artist!
 
 <div align="center">
 
