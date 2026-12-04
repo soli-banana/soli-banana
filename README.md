@@ -181,6 +181,7 @@ music is a huge part of me check this out
 - The Neighbourhood
 - Bob Moses
 
+<img src="assets/gifs/adventure-time.gif" width="100">
 </details>
 
 **my playlist:**
@@ -211,11 +212,9 @@ i really love roguelike ones
 
 
 <details>
-<summary>📚 books & stories</summary>
+<summary>📚 books</summary>
 
-Books, stories and fictional worlds I enjoy.
-
-*More favorites coming soon...*
+wip here gulp
 
 </details>
 
