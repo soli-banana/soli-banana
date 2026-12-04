@@ -149,9 +149,6 @@ the entire Marvel universe but im a bit larper. Spiderman on top
 
 <div align="center">
 
-<img src="assets/gifs/gumball.gif" width="180" alt="favorite animation">
-<img src="assets/gifs/adventure-time.gif" width="180" alt="favorite animation">
-
 </div>
 
 ---
@@ -159,6 +156,7 @@ the entire Marvel universe but im a bit larper. Spiderman on top
 ## 🎧 MUSIC
 
 <a name="music"></a>
+<img src="assets/gifs/spider-man1.gif" width="100">
 
 music is a huge part of me check this out
 
@@ -179,15 +177,7 @@ music is a huge part of me check this out
 
 </details>
 
-<details>
-<summary>♫ my music taste</summary>
-
-Alternative rock, atmospheric sounds, emotional lyrics,
-guitar riffs and songs that make you feel like you're in a movie.
-
-</details>
-
-**My playlist:**
+**my playlist:**
 
 [♫ Listen to my playlist](YOUR_SPOTIFY_OR_YOUTUBE_LINK)
 
