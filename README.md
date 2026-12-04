@@ -48,6 +48,8 @@ A few things about me:
 - ♡ i enjoy books, games and animated shows/cartoons
 - ♡ i love making people laugh reeeally much
 - ♡ im always here to help, just ask me
+- ♡ i dont talk much myself but thats cuz i like to listen instead
+- ♡ i love asking random questions to know you better so let me know if you're uncomfortable with that
 - ♡ personal space and boundaries matter to me
 
 
@@ -59,9 +61,10 @@ A few things about me:
 <details>
 <summary>✧ random facts ✧</summary>
 
-- music is one of my fav ways to express myself
+- i love racoons - my spirit animal. i also like dogs very much and i have one pretty puppy!
+- my fav colors are orange/red/grey. but i see myself as orange + cosmic blue
+- my fav food is ice cream (any flavor) and bananas/oranges
 - i loooveee making gifts for my friends
-- i dont talk much myself but thats cuz i like to listen
 - i appreciate kindness, humor and genuine people. be nice!
 
 </details>
