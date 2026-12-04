@@ -27,7 +27,7 @@
 
       lets get to know each other yay
 
-      yooo im Soli!
+      yooo im Soli!🌟
 
       i really enjoy meeting people, so please dont be shy
       but dont forget to respect personal boundaries!
