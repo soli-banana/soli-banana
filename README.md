@@ -61,7 +61,9 @@ A FEW THINGS ABOUT ME:
 <details>
 <summary>✧ random facts ✧</summary>
 
-- i love racoons - my spirit animal. i also like dogs very much and i have one pretty puppy!
+- i love raccoons - my spirit animal. i also like dogs very much and i have one pretty puppy!
+<img src="assets/gifs/raccoon-cute.gif" width="100">
+
 - my fav colors are orange/red/grey. but i see myself as orange + cosmic blue
 - my fav food - ice cream (any flavor), pizza, fries and bananas/oranges
 - i loooveee making gifts for my friends
