@@ -142,8 +142,6 @@ i have just a small amount of them
 
 the entire Marvel universe but im a bit larper. Spiderman on top
 
-<img src="assets/gifs/spider-man.gif" width="50">
-
 </details>
 
 <div align="center">
