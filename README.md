@@ -156,7 +156,7 @@ the entire Marvel universe but im a bit larper. Spiderman on top
 ## 🎧 MUSIC
 
 <a name="music"></a>
-<img src="assets/gifs/spider-man1.gif" width="100">
+<img src="assets/gifs/notes.gif" width="300">
 
 music is a huge part of me check this out
 
@@ -179,7 +179,7 @@ music is a huge part of me check this out
 
 **my playlist:**
 
-[♫ Listen to my playlist](YOUR_SPOTIFY_OR_YOUTUBE_LINK)
+[♫ SPOTIFY](YOUR_SPOTIFY_OR_YOUTUBE_LINK)
 
 ---
 
