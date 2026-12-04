@@ -200,11 +200,11 @@ i really love roguelike ones
 - The Binding of Isaac: Rebirth
 - Mewgenics
 - Balatro
-
-but there're others!
 - Sky Cotl (i play it a lot)
 - Brawl Stars
 - Super Animal Royale
+
+<img src="assets/decorations/aesthetic4.png" width="110">
 
 </details>
 
