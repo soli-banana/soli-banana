@@ -105,37 +105,43 @@ More sketches, experiments and finished pieces will appear here.
 
 ---
 
-## 🎬 MY FAVORITE WORLDS
+## 🎬 MY FAV FANDOMS
 
 <a name="favorites"></a>
 
-Some fictional universes have a special place in my heart.
+i have just a small amount of them
 
 <details>
-<summary>🐱 animation & cartoons</summary>
+<summary> my main ones</summary>
 
-- The Amazing World of Gumball
-- Madagascar franchise
-- Adventure Time
+- Alan Becker animations
+- Brawl Stars
+- Sky cotl
+- The Henry Stickmin Collection (THSC)
+- Demon Slayer (KNY)
+- Jujutsu Kaisen (JJK)
+- Project Sekai (PJSK)
+- Ace Attorney
+- Undertale
 
 </details>
 
 <details>
-<summary>⚔️ anime</summary>
+<summary>others</summary>
 
-- Demon Slayer
-- Noragami
-- Jujutsu Kaisen
 - SK8 the Infinity
+- Sally Face (SF)
+- Adventure Time
+- The Amazing World of Gumball (TAWoG)
+- CookieRun: Kingdom (CRK)
 
 </details>
 
 <details>
-<summary>🦸 MARVEL UNIVERSE</summary>
+<summary>MARVEL UNIVERSE</summary>
 
-The entire Marvel universe!
-
-Movies, characters, stories and everything in between.
+the entire Marvel universe but im a bit larper. Spiderman on top
+<img src="assets/gifs/gumball.gif" width="180" alt="favorite animation">
 
 </details>
 
