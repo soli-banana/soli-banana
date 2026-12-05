@@ -187,7 +187,7 @@ music is a huge part of me check this out
 
 **my playlist:**
 
-[♫ SPOTIFY](YOUR_SPOTIFY_OR_YOUTUBE_LINK)
+[♫ SPOTIFY](WIPOK)
 
 ---
 
