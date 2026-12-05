@@ -247,7 +247,7 @@ i grew up alongside them and they’re all a bit like me. so if we happen to sha
     </td>
     <td width="65%" valign="middle">
 
-    Yellow from AvA ♡
+    Yellow ♡
 
   </td>
   </tr>
@@ -257,7 +257,7 @@ i grew up alongside them and they’re all a bit like me. so if we happen to sha
   <tr>
     <td width="65%" valign="middle">
 
-    TSC from AvA ♡
+    TSC ♡
     ive been a fan of this guy for 10 years-
 
   </td>
@@ -274,12 +274,15 @@ also i love their friendship and wanna see more interactions between them
 <img src="assets/decorations/yellow.png" width="102">
 
 ---
-VELOCIRAPIDS TRIO
+`[ VELOCIRAPIDS TRIO ]`
 
-from brawl stars
+<img src="assets/gifs/ocean.gif" width="400">
 
+*the dumbest trio ever*
 
-
+<img src="assets/gifs/brawl-stars-buzz.gif" width="120">
+<img src="assets/gifs/doug-brawl-stars2.gif" width="150">
+<img src="assets/gifs/brawl-stars-pierce.gif" width="153">
 
 
 ---
