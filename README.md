@@ -273,10 +273,16 @@ also i love their friendship and wanna see more interactions between them
 <img src="assets/gifs/yellow-second.gif" width="100">
 <img src="assets/decorations/yellow.png" width="102">
 
+---
+VELOCIRAPIDS TRIO
+
+from brawl stars
+
+
+
 
 
 ---
-
 <div align="center">
 
 </div>
