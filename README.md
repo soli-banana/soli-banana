@@ -278,6 +278,15 @@ also i love their friendship and wanna see more interactions between them
 
 <img src="assets/gifs/ocean.gif" width="400">
 
+👓🌭🧢
+
+
+
+Buzz, Doug and Pierce ♡
+
+
+
+
 *the dumbest trio ever*
 
 <img src="assets/gifs/brawl-stars-buzz.gif" width="120">
