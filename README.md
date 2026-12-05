@@ -88,7 +88,7 @@ A FEW THINGS ABOUT ME:
 
 <a name="my-art"></a>
 
-im an artist!
+im an artist! but its wip here
 
 <div align="center">
 
@@ -287,12 +287,7 @@ also i love their friendship and wanna see more interactions between them
 <img src="assets/gifs/emoji_dino_happy.gif" width="70">
 <img src="assets/gifs/emoji_pierce_happy.gif" width="105">
 
-
-
 Buzz ♡ Doug ♡ Pierce
-
-
-
 
 *the dumbest trio ever*
 
@@ -301,7 +296,7 @@ Buzz ♡ Doug ♡ Pierce
 <img src="assets/gifs/brawl-stars-pierce.gif" width="153">
 
 \
-<img src="assets/decorations/arrow.png" width="50">
+<img src="assets/decorations/arrow.png" width="35">
 
 i love him much
 
