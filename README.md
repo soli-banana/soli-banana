@@ -321,8 +321,9 @@ love this idiots ♡
 <img src="assets/gifs/papyrus.gif" width="120">
 
 
-    they are among my oldest favorites
-    each of them has helped shape new traits within me
+  they are among my oldest favorites
+  \
+  each of them has helped shape new traits within me
 
 
 <div align="center">
@@ -333,9 +334,9 @@ love this idiots ♡
 <img src="assets/gifs/tech.gif" width="60%">
 
 i think thats it
-
+\
 this page is a small collection of things that make me happy
-
+\
 it was made more for my own sake
 
 **thank you for visiting !**
