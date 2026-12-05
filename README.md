@@ -321,7 +321,7 @@ love this idiots ♡
 <img src="assets/gifs/papyrus.gif" width="120">
 
   <tr>
-    <td width="30%" valign="middle">
+    <td width="100%" valign="middle">
 
     they are among my oldest favorites
     each of them has helped shape new traits within me
