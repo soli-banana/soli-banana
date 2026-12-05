@@ -235,6 +235,8 @@ a little collection of my fav characters
 
 i grew up alongside them and they’re all a bit like me. so if we happen to share some of the same favorites maybe we could get along!
 
+---
+
 `[ LITTLE SILLIES ]`
 
 <table>
@@ -254,14 +256,21 @@ i grew up alongside them and they’re all a bit like me. so if we happen to sha
   <tr>
     <td width="65%" valign="middle">
 
-    TSC from AvA♡
+    TSC from AvA ♡
+    ive been a fan of this guy for 10 years-
 
   </td>
     <td width="35%" align="center">
-      <img src="assets/gifs/tsc.gif" width="100">
+      <img src="assets/gifs/tsc2.gif" width="100">
     </td>
   </tr>
 </table>
+
+also i love their friendship and wanna see more interactions between them
+
+<img src="assets/gifs/yellow-second.gif" width="100">
+
+---
 
 <div align="center">
 
