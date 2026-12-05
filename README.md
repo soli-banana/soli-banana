@@ -336,14 +336,15 @@ love this idiots ♡
 
 i think thats it
 
-this page is a small collection of things that make me
+this page is a small collection of things that make me happy
 
 it was made more for my own sake
 
 **thank you for visiting !**
+<img src="assets/gifs/gog-the-alien-alien-dog.gif" width="5%">
 
 <div align="center">
 
-<img src="assets/gifs/divider.gif" width="80%" alt="divider">
+<img src="assets/gifs/virus.gif" width="45%">
 
 </div>
