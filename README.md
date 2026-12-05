@@ -240,7 +240,7 @@ i grew up alongside them and they’re all a bit like me. so if we happen to sha
 
 `[ LITTLE SILLIES ]`
 
-<img src="assets/gifs/scrollbar.gif" width="400">
+<img src="assets/gifs/scrollbar.gif" width="500">
 
 <table>
   <tr>
@@ -250,6 +250,7 @@ i grew up alongside them and they’re all a bit like me. so if we happen to sha
     <td width="65%" valign="middle">
 
     Yellow ♡
+    we all know he deserves more attention
 
   </td>
   </tr>
@@ -299,6 +300,12 @@ Buzz ♡ Doug ♡ Pierce
 <img src="assets/gifs/doug-brawl-stars2.gif" width="150">
 <img src="assets/gifs/brawl-stars-pierce.gif" width="153">
 
+\
+<img src="assets/decorations/arrow.png" width="50">
+
+i love him much
+
+<img src="assets/gifs/doug-brawl-stars.gif" width="150">
 
 ---
 <div align="center">
