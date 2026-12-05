@@ -240,6 +240,8 @@ i grew up alongside them and they’re all a bit like me. so if we happen to sha
 
 `[ LITTLE SILLIES ]`
 
+<img src="assets/gifs/scrollbar.gif" width="400">
+
 <table>
   <tr>
     <td width="35%" align="center" valign="middle">
@@ -283,6 +285,8 @@ also i love their friendship and wanna see more interactions between them
 <img src="assets/gifs/emoji_buzz_happy.gif" width="70">
 <img src="assets/gifs/emoji_dino_happy.gif" width="70">
 <img src="assets/gifs/emoji_pierce_happy.gif" width="105">
+
+
 
 Buzz ♡ Doug ♡ Pierce
 
