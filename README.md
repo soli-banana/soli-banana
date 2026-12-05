@@ -305,6 +305,14 @@ i love him much
 <img src="assets/gifs/doug-brawl-stars.gif" width="150">
 
 ---
+`[ RED BUMS ]`
+
+<img src="assets/decorations/ctrlpanel.png" width="400">
+
+
+
+
+---
 <div align="center">
 
 </div>
