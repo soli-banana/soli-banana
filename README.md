@@ -293,12 +293,12 @@ Buzz ♡ Doug ♡ Pierce
 
 *the dumbest trio ever*
 
-<img src="assets/gifs/brawl-stars-buzz.gif" width="120">
+<img src="assets/gifs/brawl-stars-buzz.gif" width="121">
 <img src="assets/gifs/doug-brawl-stars2.gif" width="150">
 <img src="assets/gifs/brawl-stars-pierce.gif" width="153">
 
 \
-<img src="assets/decorations/arrow.png" width="35">
+<img src="assets/decorations/arrow.png" width="50">
 
 i love him much
 
@@ -309,13 +309,26 @@ i love him much
 
 <img src="assets/decorations/ctrlpanel.png" width="400">
 
+love this idiots ♡
 
+<img src="assets/gifs/charles-calvin.gif" width="120">
+<img src="assets/decorations/arrowleft.png" width="50">
+<img src="assets/decorations/arrowbelow.png" width="50">
+<img src="assets/decorations/arrowright.png" width="50">
+<img src="assets/gifs/itadori-yuji.gif" width="120">
 
+\
+<img src="assets/gifs/papyrus.gif" width="120">
 
----
+  <tr>
+    <td width="30%" valign="middle">
+
+    they are among my oldest favorites
+    each of them has helped shape new traits within me
+
+  </td>
+
 <div align="center">
-
-</div>
 
 ---
 
