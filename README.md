@@ -237,7 +237,31 @@ i grew up alongside them and they’re all a bit like me. so if we happen to sha
 
 `[ LITTLE SILLIES ]`
 
+<table>
+  <tr>
+    <td width="35%" align="center" valign="middle">
+      <img src="assets/gifs/yellow-working.gif" width="100">
+    </td>
+    <td width="65%" valign="middle">
 
+    Yellow from AvA ♡
+
+  </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="65%" valign="middle">
+
+    TSC from AvA♡
+
+  </td>
+    <td width="35%" align="center">
+      <img src="assets/gifs/tsc.gif" width="100">
+    </td>
+  </tr>
+</table>
 
 <div align="center">
 
