@@ -269,7 +269,11 @@ i grew up alongside them and they’re all a bit like me. so if we happen to sha
 
 also i love their friendship and wanna see more interactions between them
 
+<img src="assets/gifs/tsc.gif" width="90">
 <img src="assets/gifs/yellow-second.gif" width="100">
+<img src="assets/decorations/yellow.png" width="102">
+
+
 
 ---
 
