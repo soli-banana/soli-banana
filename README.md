@@ -334,22 +334,16 @@ love this idiots ♡
 
 ## 💌 A LITTLE NOTE
 
-I believe in being kind, making people feel comfortable
-and being there for the people who matter.
+i think thats it
 
-This page is a small collection of things that make me,
-well... me.
+this page is a small collection of things that make me
 
-Thank you for visiting my corner of the internet!
+it was made more for my own sake
+
+**thank you for visiting !**
 
 <div align="center">
 
-`♡ stay curious · stay kind · be yourself ♡`
-
 <img src="assets/gifs/divider.gif" width="80%" alt="divider">
-
-**END OF TRANSMISSION**
-
-`© 2026 — MY LITTLE INTERNET SPACE`
 
 </div>
