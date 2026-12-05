@@ -278,11 +278,13 @@ also i love their friendship and wanna see more interactions between them
 
 <img src="assets/gifs/ocean.gif" width="400">
 
-👓🌭🧢
+👓♡🌭♡🧢
 
+<img src="assets/gifs/emoji_buzz_happy.gif" width="70">
+<img src="assets/gifs/emoji_dino_happy.gif" width="70">
+<img src="assets/gifs/emoji_pierce_happy.gif" width="105">
 
-
-Buzz, Doug and Pierce ♡
+Buzz ♡ Doug ♡ Pierce
 
 
 
