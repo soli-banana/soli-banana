@@ -191,7 +191,7 @@ music is a huge part of me check this out
 
 ---
 
-## 🎮 GAMES & BOOKS
+## 🎮 GAMES & BOOKS 📚
 <img src="assets/gifs/book.gif" width="350">
 
 <a name="games-books"></a>
@@ -229,8 +229,9 @@ wip here gulp
 
 <a name="characters"></a>
 
-A little collection of fictional people
-who live rent-free in my head.
+a little collection of my fav characters
+
+i grew up alongside them and they’re all a bit like me. so if we happen to share some of the same favorites maybe we could get along!
 
 `[ CHARACTER GALLERY COMING SOON ]`
 
