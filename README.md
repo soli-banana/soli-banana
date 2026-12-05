@@ -231,13 +231,15 @@ wip here gulp
 
 a little collection of my fav characters
 
+<img src="assets/decorations/food-candycanes.png" width="110">
+
 i grew up alongside them and they’re all a bit like me. so if we happen to share some of the same favorites maybe we could get along!
 
-`[ CHARACTER GALLERY COMING SOON ]`
+`[ LITTLE SILLIES ]`
+
+
 
 <div align="center">
-
-<img src="assets/gifs/anime.gif" width="200" alt="favorite character gif">
 
 </div>
 
