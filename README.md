@@ -10,7 +10,8 @@
 `✦ hi!!! its me the laziest chud ✦`
 
 
-[ ABOUT ME ](#about-me) • [ ART ](#my-art) • [ FANDOMS ](#fandoms) • [ MUSIC ](#music)
+[ ABOUT ME ](#about-me) • [ ART ](#my-art) • [ FANDOMS ](#fandoms) • [ MUSIC ](#music) • [ GAMES&BOOKS ](#games-books) • [ CHARACTERS ](#characters)
+
 
 
 <div align="center">
@@ -193,6 +194,8 @@ music is a huge part of me check this out
 ## 🎮 GAMES & BOOKS
 <img src="assets/gifs/book.gif" width="350">
 
+<a name="games-books"></a>
+
 <details>
 <summary>🎮 games</summary>
 i really love roguelike ones
@@ -216,11 +219,15 @@ i really love roguelike ones
 
 wip here gulp
 
+<img src="assets/decorations/aesthetic2.png" width="110">
+
 </details>
 
 ---
 
 ## ✧ FAVORITE CHARACTERS
+
+<a name="characters"></a>
 
 A little collection of fictional people
 who live rent-free in my head.
