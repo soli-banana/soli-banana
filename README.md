@@ -332,7 +332,8 @@ love this idiots ♡
 
 ---
 
-## 💌 A LITTLE NOTE
+## 📝 A LITTLE NOTE
+<img src="assets/gifs/tech.gif" width="60%">
 
 i think thats it
 
