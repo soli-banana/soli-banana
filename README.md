@@ -250,6 +250,7 @@ i grew up alongside them and they’re all a bit like me. so if we happen to sha
     <td width="65%" valign="middle">
 
     Yellow ♡
+    
     we all know he deserves more attention
 
   </td>
@@ -261,6 +262,7 @@ i grew up alongside them and they’re all a bit like me. so if we happen to sha
     <td width="65%" valign="middle">
 
     TSC ♡
+    
     ive been a fan of this guy for 10 years-
 
   </td>
