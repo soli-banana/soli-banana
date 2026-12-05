@@ -51,7 +51,7 @@ A FEW THINGS ABOUT ME:
 - ♡ im always here to help, just ask me
 - ♡ i dont talk much myself but thats cuz i like to listen instead
 - ♡ i love asking random questions to know you better so let me know if you're uncomfortable with that
-- ♡ personal space and boundaries matter to me
+- ♡ i can disappear sometimes. that means im busy asf or feel really bad and need some time alone
 
 
 ♡ i care deeply about the people close to me, they're my world hihiih guys
