@@ -226,6 +226,7 @@ wip here gulp
 ---
 
 ## ✧ FAVORITE CHARACTERS
+<img src="assets/gifs/rotatingstars.gif" width="450">
 
 <a name="characters"></a>
 
